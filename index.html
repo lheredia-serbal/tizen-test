@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+    <html lang="en-gb">
+        
+        <head>
+
+        <meta charset="UTF-8">
+        
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- 1) SDK TV -->
+        <script src="$WEBAPIS/webapis/webapis.js"></script>
+
+        <!-- 3) Tu app (podés usar defer para mantener orden y no bloquear render) -->
+        <script defer src="js/languages/i18n.js"></script>
+        <script src="js/api/state.js"></script>
+        <script src="js/api/http.js"></script>
+        <script src="js/api/storage.js"></script>
+        <script src="js/client/config.js"></script>
+        <script src="js/utils/platform.js"></script>
+        <script src="js/services/backend.js"></script>
+        <script src="js/templates/ui.js"></script>
+        <script src="js/bootstrap.js"></script>
+    </head>
+
+
+    <body style="background-color: black;">
+        <div id="container-error" class="center-error">
+            <div class="error-container">
+                <div class="error-connection" id="error-message" data-i18n="serverConnectionProblem"></div>
+                <div id="error-subtitle"></div>
+                <div class="align-item-center">
+                    <button type="button" id="btn-retry" tabindex="0" class="btn" onkeydown="retry()" onclick="retry()" data-i18n="retry"></button>
+                </div>
+            </div>
+        </div>
+
+        <div id="loading" class="center-logo">
+            <div class="app-spinner-initial">
+              <div class="lds-ellipsis">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+            </div>
+        </div>
+    </body>
+</html>
